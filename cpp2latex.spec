@@ -10,6 +10,11 @@ License:	GPL
 Group:		Development/C++
 Url:		https://www.arnoldarts.de/drupal/?q=Cpp2LaTeX
 Source0:	http://www.arnoldarts.de/drupal/files/downloads/cpp2latex/%{name}-%{version}.tar.bz2
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	flex
 Requires:	tetex-latex
 Patch1:		cpp2latex-2.3-gcc43.patch
