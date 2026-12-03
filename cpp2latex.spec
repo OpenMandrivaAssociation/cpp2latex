@@ -1,6 +1,6 @@
 %define name cpp2latex
 %define version 2.3
-%define release 2
+%define release 3
 
 Summary:	Converts C/C++ code to a LaTeX file
 Name:		%{name}
